@@ -1,4 +1,6 @@
-# Ubuntu Server | Jak jsem ověřila, že běží správný web
+![Ubuntu Server. Linux a sítě. SSH, Apache a Bash.](portfolio-uvod.jpg)
+
+# Linux a ověření webového serveru z Windows
 
 **Závěrečný projekt Linux Akademie ENGETO · leden 2026**
 
